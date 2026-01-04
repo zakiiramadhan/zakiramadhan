@@ -1,0 +1,108 @@
+<!-- ================= index.html ================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Muhamad Zaki Ramadhan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="#" onclick="showSection('home')">Home</a>
+    <a href="#" onclick="showSection('profile')">Profile</a>
+    <a href="#" onclick="showSection('project')">Karya & Project</a>
+    <a href="#" onclick="showSection('media')">Media</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+
+  <section id="home" class="active">
+  <div class="card home-wrapper">
+    <img src="media/profile.jpg" alt="Foto jaki.jpeg" class="profile-img" />
+    <div class="home-text">
+      <h1>Selamat Datang di Website Portofolio Saya</h1>
+      <p>Halo, saya <b>Muhamad Zaki Ramadhan</b>, mahasiswa Sistem Informasi yang tertarik pada pengembangan web dan teknologi.</p>
+    </div>
+  </div>
+</section>
+
+  <section id="profile">
+    <h1>Profile Saya</h1>
+    <div class="card">
+      <p><b>Nama:</b> Muhamad Zaki Ramadhan</p>
+      <p><b>Program Studi:</b> Sistem Informasi</p>
+      <p><b>Minat:</b> Web Development</p>
+    </div>
+  </section>
+
+  <section id="project">
+  <h1>Karya & Project</h1>
+
+  <div class="card project-item">
+    <h3>Website Bio Link</h3>
+    <img src="media/project1.jpg" alt="Project Bio Link" />
+    <p>Website bio link sederhana menggunakan HTML dan CSS.</p>
+  </div>
+
+  <div class="card project-item">
+    <h3>Landing Page</h3>
+    <img src="media/project2.jpg" alt="Project Landing Page" />
+    <p>Landing page responsif untuk promosi produk.</p>
+  </div>
+
+  <div class="card project-item">
+    <h3>Website Portofolio</h3>
+    <img src="media/project3.jpg" alt="Project Portofolio" />
+    <p>Website portofolio dinamis dengan HTML, CSS, dan JavaScript.</p>
+  </div>
+</section>
+
+  <section id="media">
+  <h1>Media</h1>
+  <div class="card media-grid">
+
+    <!-- GAMBAR -->
+    <div class="media-item">
+      <h3>Gambar</h3>
+      <img src="abg guwa.jpeg" alt="Foto Saya" />
+    </div>
+
+    <!-- VIDEO -->
+    <div class="media-item">
+      <h3>Video</h3>
+      <video controls>
+        <source src="emel.mp4" type="video/mp4" />
+        Browser tidak mendukung video.
+      </video>
+    </div>
+
+    <!-- AUDIO -->
+    <div class="media-item">
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="y2mate.com - CENTRAL CEE FT LIL BABY  BAND4BAND MUSIC VIDEO.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+
+    <!-- DOKUMEN -->
+    <div class="media-item">
+      <h3>Dokumen</h3>
+      <a href="CV_Muhamad_Zaki_Ramadhan.docx" target="_blank">📄 Lihat CV</a>
+    </div>
+
+  </div>
+</section>
+
+    </main>
+
+  <footer>
+    <p>Muhamad Zaki Ramadhan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
